@@ -1,4 +1,4 @@
-# 機密
+# 環境變數檔案
 .env
 
 # Python 環境與快取
@@ -13,8 +13,8 @@ dist/
 .ipynb_checkpoints/
 
 # LIGO 資料與模型
-data/
-models/
+Dataets/
+# models/
 *.hdf5
 *.h5
 *.gwf
