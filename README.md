@@ -1,4 +1,4 @@
-# Anomaly detection in LIGO O3 data — final project (report v3)
+# Anomaly detection in LIGO O3 data — final project
 
 Team Magic Conch. Code, results and slides for our final presentation on the
 [HDR Challenge](https://www.codabench.org/competitions/2626/) (Codabench 2626): find anomalous
@@ -35,7 +35,7 @@ fp/
   src/run_experiment.py  trains and evaluates every method for one seed -> results/results_seed{N}.json
   src/make_figures.py    tables and report figures from all seeds -> results/tables.md, figures/
   results/               per-seed results (json), reconstruction errors (npz), training logs
-  figures/               figures for the written report
+  figures/               figures for the report
   patch_sweep/           appendix A12: B0-patch with different patch sizes and d_model
 Dataset/                 challenge data, not in git (see below)
 ```
