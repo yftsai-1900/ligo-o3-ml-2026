@@ -1,0 +1,16 @@
+# Raw challenge data (~916 MB) -- download from Codabench 2626, see README
+Dataset
+Dataset.zip
+*.npy
+!fp/**/*.npy
+
+# Python / editor junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.swp
+.DS_Store
+
+# quick smoke-test outputs
+fp/patch_sweep/out/summary_quick.json
