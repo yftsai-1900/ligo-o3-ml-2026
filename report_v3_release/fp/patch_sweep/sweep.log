@@ -1,0 +1,144 @@
+data loaded (1s), device=cuda
+
+=== patch20_d32 seed 0: 10 tokens, 99,592 params ===
+  [patch20_d32 s0] epoch   1  train 7.3400e-01  val 2.6268e-01  (4s)
+  [patch20_d32 s0] epoch  11  train 6.9280e-03  val 1.8931e-03  (41s)
+  [patch20_d32 s0] epoch  21  train 1.7420e-03  val 1.7413e-03  (78s)
+  [patch20_d32 s0] epoch  31  train 1.7407e-03  val 1.7412e-03  (117s)
+  [patch20_d32 s0] epoch  41  train 1.7408e-03  val 1.7414e-03  (155s)
+  [patch20_d32 s0] done: 50 epochs, best val 1.7407e-03, 190s
+  patch20_d32 seed 0: AUC bbh 0.576 sglf 0.444 | TNR@TPR0.9 bbh 0.131 sglf 0.048 | 190s
+
+=== patch20_d32 seed 1: 10 tokens, 99,592 params ===
+  [patch20_d32 s1] epoch   1  train 6.8220e-01  val 2.5102e-01  (3s)
+  [patch20_d32 s1] epoch  11  train 8.4777e-03  val 8.2564e-03  (41s)
+  [patch20_d32 s1] epoch  21  train 1.7426e-03  val 1.7420e-03  (79s)
+  [patch20_d32 s1] epoch  31  train 1.7405e-03  val 1.7436e-03  (117s)
+  [patch20_d32 s1] done: 38 epochs, best val 1.7403e-03, 144s
+  patch20_d32 seed 1: AUC bbh 0.572 sglf 0.450 | TNR@TPR0.9 bbh 0.127 sglf 0.049 | 144s
+
+=== patch20_d32 seed 2: 10 tokens, 99,592 params ===
+  [patch20_d32 s2] epoch   1  train 6.5334e-01  val 2.1595e-01  (4s)
+  [patch20_d32 s2] epoch  11  train 1.8817e-03  val 1.7623e-03  (41s)
+  [patch20_d32 s2] epoch  21  train 1.7427e-03  val 1.7421e-03  (78s)
+  [patch20_d32 s2] epoch  31  train 1.7408e-03  val 1.7432e-03  (116s)
+  [patch20_d32 s2] done: 36 epochs, best val 1.7412e-03, 135s
+  patch20_d32 seed 2: AUC bbh 0.581 sglf 0.445 | TNR@TPR0.9 bbh 0.134 sglf 0.049 | 135s
+
+=== patch20_d32 seed 3: 10 tokens, 99,592 params ===
+  [patch20_d32 s3] epoch   1  train 6.8675e-01  val 2.2670e-01  (4s)
+  [patch20_d32 s3] epoch  11  train 8.3601e-03  val 8.2193e-03  (32s)
+  [patch20_d32 s3] epoch  21  train 1.7423e-03  val 1.7433e-03  (58s)
+  [patch20_d32 s3] epoch  31  train 1.7408e-03  val 1.7413e-03  (84s)
+  [patch20_d32 s3] done: 32 epochs, best val 1.7409e-03, 87s
+  patch20_d32 seed 3: AUC bbh 0.588 sglf 0.447 | TNR@TPR0.9 bbh 0.140 sglf 0.050 | 87s
+  DONE patch20_d32 -> /home/jerrychen/Desktop/GRAK_report/report_v2/fp/patch_sweep/out/patch20_d32.png
+
+=== patch50_d32 seed 0: 4 tokens, 78,340 params ===
+  [patch50_d32 s0] epoch   1  train 9.7307e-01  val 6.6460e-01  (3s)
+  [patch50_d32 s0] epoch  11  train 4.3556e-01  val 4.3465e-01  (28s)
+  [patch50_d32 s0] epoch  21  train 4.3489e-01  val 4.3416e-01  (53s)
+  [patch50_d32 s0] epoch  31  train 4.3481e-01  val 4.3400e-01  (79s)
+  [patch50_d32 s0] epoch  41  train 4.3480e-01  val 4.3396e-01  (105s)
+  [patch50_d32 s0] done: 50 epochs, best val 4.3392e-01, 128s
+  patch50_d32 seed 0: AUC bbh 0.955 sglf 0.258 | TNR@TPR0.9 bbh 0.872 sglf 0.000 | 128s
+
+=== patch50_d32 seed 1: 4 tokens, 78,340 params ===
+  [patch50_d32 s1] epoch   1  train 9.7043e-01  val 6.6721e-01  (3s)
+  [patch50_d32 s1] epoch  11  train 4.3594e-01  val 4.3477e-01  (27s)
+  [patch50_d32 s1] epoch  21  train 4.3496e-01  val 4.3389e-01  (52s)
+  [patch50_d32 s1] epoch  31  train 4.3484e-01  val 4.3388e-01  (78s)
+  [patch50_d32 s1] done: 38 epochs, best val 4.3382e-01, 96s
+  patch50_d32 seed 1: AUC bbh 0.956 sglf 0.258 | TNR@TPR0.9 bbh 0.871 sglf 0.000 | 96s
+
+=== patch50_d32 seed 2: 4 tokens, 78,340 params ===
+  [patch50_d32 s2] epoch   1  train 9.7092e-01  val 6.6180e-01  (3s)
+  [patch50_d32 s2] epoch  11  train 4.3585e-01  val 4.3449e-01  (28s)
+  [patch50_d32 s2] epoch  21  train 4.3497e-01  val 4.3381e-01  (53s)
+  [patch50_d32 s2] epoch  31  train 4.3485e-01  val 4.3383e-01  (79s)
+  [patch50_d32 s2] done: 32 epochs, best val 4.3380e-01, 81s
+  patch50_d32 seed 2: AUC bbh 0.957 sglf 0.264 | TNR@TPR0.9 bbh 0.875 sglf 0.000 | 81s
+
+=== patch50_d32 seed 3: 4 tokens, 78,340 params ===
+  [patch50_d32 s3] epoch   1  train 9.7104e-01  val 6.6315e-01  (3s)
+  [patch50_d32 s3] epoch  11  train 4.3553e-01  val 4.3460e-01  (28s)
+  [patch50_d32 s3] epoch  21  train 4.3514e-01  val 4.3425e-01  (54s)
+  [patch50_d32 s3] epoch  31  train 4.3498e-01  val 4.3416e-01  (79s)
+  [patch50_d32 s3] epoch  41  train 4.3487e-01  val 4.3406e-01  (104s)
+  [patch50_d32 s3] done: 50 epochs, best val 4.3400e-01, 127s
+  patch50_d32 seed 3: AUC bbh 0.957 sglf 0.262 | TNR@TPR0.9 bbh 0.878 sglf 0.000 | 127s
+  DONE patch50_d32 -> /home/jerrychen/Desktop/GRAK_report/report_v2/fp/patch_sweep/out/patch50_d32.png
+
+=== patch50_d16 seed 0: 4 tokens, 46,068 params ===
+  [patch50_d16 s0] epoch   1  train 1.0666e+00  val 8.7496e-01  (3s)
+  [patch50_d16 s0] epoch  11  train 6.8534e-01  val 6.8447e-01  (28s)
+  [patch50_d16 s0] epoch  21  train 6.8470e-01  val 6.8395e-01  (53s)
+  [patch50_d16 s0] epoch  31  train 6.8444e-01  val 6.8362e-01  (78s)
+  [patch50_d16 s0] epoch  41  train 6.8423e-01  val 6.8336e-01  (103s)
+  [patch50_d16 s0] done: 50 epochs, best val 6.8326e-01, 126s
+  patch50_d16 seed 0: AUC bbh 0.927 sglf 0.475 | TNR@TPR0.9 bbh 0.774 sglf 0.000 | 126s
+
+=== patch50_d16 seed 1: 4 tokens, 46,068 params ===
+  [patch50_d16 s1] epoch   1  train 1.0919e+00  val 8.8881e-01  (3s)
+  [patch50_d16 s1] epoch  11  train 6.8540e-01  val 6.8424e-01  (28s)
+  [patch50_d16 s1] epoch  21  train 6.8456e-01  val 6.8359e-01  (53s)
+  [patch50_d16 s1] epoch  31  train 6.8445e-01  val 6.8346e-01  (78s)
+  [patch50_d16 s1] epoch  41  train 6.8437e-01  val 6.8333e-01  (103s)
+  [patch50_d16 s1] done: 50 epochs, best val 6.8322e-01, 126s
+  patch50_d16 seed 1: AUC bbh 0.932 sglf 0.464 | TNR@TPR0.9 bbh 0.785 sglf 0.000 | 126s
+
+=== patch50_d16 seed 2: 4 tokens, 46,068 params ===
+  [patch50_d16 s2] epoch   1  train 1.0468e+00  val 8.7028e-01  (3s)
+  [patch50_d16 s2] epoch  11  train 6.8497e-01  val 6.8424e-01  (27s)
+  [patch50_d16 s2] epoch  21  train 6.8430e-01  val 6.8349e-01  (52s)
+  [patch50_d16 s2] epoch  31  train 6.8415e-01  val 6.8333e-01  (77s)
+  [patch50_d16 s2] epoch  41  train 6.8410e-01  val 6.8326e-01  (102s)
+  [patch50_d16 s2] done: 50 epochs, best val 6.8323e-01, 125s
+  patch50_d16 seed 2: AUC bbh 0.929 sglf 0.463 | TNR@TPR0.9 bbh 0.775 sglf 0.000 | 125s
+
+=== patch50_d16 seed 3: 4 tokens, 46,068 params ===
+  [patch50_d16 s3] epoch   1  train 1.0593e+00  val 8.6500e-01  (2s)
+  [patch50_d16 s3] epoch  11  train 6.8514e-01  val 6.8409e-01  (27s)
+  [patch50_d16 s3] epoch  21  train 6.8461e-01  val 6.8369e-01  (52s)
+  [patch50_d16 s3] epoch  31  train 6.8440e-01  val 6.8349e-01  (77s)
+  [patch50_d16 s3] epoch  41  train 6.8428e-01  val 6.8336e-01  (103s)
+  [patch50_d16 s3] done: 50 epochs, best val 6.8331e-01, 125s
+  patch50_d16 seed 3: AUC bbh 0.931 sglf 0.456 | TNR@TPR0.9 bbh 0.787 sglf 0.000 | 125s
+  DONE patch50_d16 -> /home/jerrychen/Desktop/GRAK_report/report_v2/fp/patch_sweep/out/patch50_d16.png
+
+=== patch50_d8 seed 0: 4 tokens, 29,932 params ===
+  [patch50_d8 s0] epoch   1  train 1.0684e+00  val 9.4828e-01  (2s)
+  [patch50_d8 s0] epoch  11  train 8.3924e-01  val 8.3804e-01  (27s)
+  [patch50_d8 s0] epoch  21  train 8.3708e-01  val 8.3655e-01  (52s)
+  [patch50_d8 s0] epoch  31  train 8.3654e-01  val 8.3625e-01  (78s)
+  [patch50_d8 s0] epoch  41  train 8.3629e-01  val 8.3614e-01  (103s)
+  [patch50_d8 s0] done: 50 epochs, best val 8.3610e-01, 125s
+  patch50_d8 seed 0: AUC bbh 0.790 sglf 0.557 | TNR@TPR0.9 bbh 0.411 sglf 0.000 | 125s
+
+=== patch50_d8 seed 1: 4 tokens, 29,932 params ===
+  [patch50_d8 s1] epoch   1  train 1.0794e+00  val 9.5889e-01  (2s)
+  [patch50_d8 s1] epoch  11  train 8.3879e-01  val 8.3873e-01  (27s)
+  [patch50_d8 s1] epoch  21  train 8.3701e-01  val 8.3743e-01  (52s)
+  [patch50_d8 s1] epoch  31  train 8.3656e-01  val 8.3709e-01  (78s)
+  [patch50_d8 s1] epoch  41  train 8.3631e-01  val 8.3687e-01  (104s)
+  [patch50_d8 s1] done: 50 epochs, best val 8.3668e-01, 126s
+  patch50_d8 seed 1: AUC bbh 0.811 sglf 0.552 | TNR@TPR0.9 bbh 0.457 sglf 0.000 | 126s
+
+=== patch50_d8 seed 2: 4 tokens, 29,932 params ===
+  [patch50_d8 s2] epoch   1  train 1.1044e+00  val 9.6782e-01  (3s)
+  [patch50_d8 s2] epoch  11  train 8.4101e-01  val 8.3912e-01  (28s)
+  [patch50_d8 s2] epoch  21  train 8.3836e-01  val 8.3761e-01  (54s)
+  [patch50_d8 s2] epoch  31  train 8.3707e-01  val 8.3736e-01  (80s)
+  [patch50_d8 s2] epoch  41  train 8.3684e-01  val 8.3712e-01  (105s)
+  [patch50_d8 s2] done: 50 epochs, best val 8.3704e-01, 128s
+  patch50_d8 seed 2: AUC bbh 0.834 sglf 0.603 | TNR@TPR0.9 bbh 0.512 sglf 0.000 | 128s
+
+=== patch50_d8 seed 3: 4 tokens, 29,932 params ===
+  [patch50_d8 s3] epoch   1  train 1.1052e+00  val 9.6699e-01  (3s)
+  [patch50_d8 s3] epoch  11  train 8.4067e-01  val 8.3899e-01  (28s)
+  [patch50_d8 s3] epoch  21  train 8.3801e-01  val 8.3742e-01  (53s)
+  [patch50_d8 s3] epoch  31  train 8.3706e-01  val 8.3706e-01  (79s)
+  [patch50_d8 s3] epoch  41  train 8.3678e-01  val 8.3692e-01  (105s)
+  [patch50_d8 s3] done: 50 epochs, best val 8.3685e-01, 128s
+  patch50_d8 seed 3: AUC bbh 0.828 sglf 0.518 | TNR@TPR0.9 bbh 0.504 sglf 0.000 | 128s
+  DONE patch50_d8 -> /home/jerrychen/Desktop/GRAK_report/report_v2/fp/patch_sweep/out/patch50_d8.png

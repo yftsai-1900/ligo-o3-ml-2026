@@ -1,0 +1,84 @@
+seed=2 device=cuda NVIDIA GeForce GTX 1660
+
+=== B0 official Transformer AE ===
+  [B0] epoch   1  train 8.2173e-01  val 5.9972e-01  (17s)
+  [B0] epoch  11  train 1.8201e-01  val 8.4872e-02  (188s)
+  [B0] epoch  21  train 1.8940e-02  val 5.2502e-03  (360s)
+  [B0] epoch  31  train 1.2479e-02  val 4.6861e-03  (532s)
+  [B0] epoch  41  train 8.8295e-03  val 2.7167e-03  (704s)
+  [B0] done: 50 epochs, best val 2.1606e-03, 859s
+  -> B0                     bbh   TNR@TPR=0.9 te 0.2746  AUC te 0.6830
+  -> B0                     sglf  TNR@TPR=0.9 te 0.2869  AUC te 0.6951
+
+=== B0' Patch-Transformer AE ===
+  [B0p] epoch   1  train 7.9465e-01  val 7.8535e-01  (3s)
+  [B0p] epoch  11  train 7.8110e-01  val 7.8085e-01  (35s)
+  [B0p] epoch  21  train 7.8041e-01  val 7.8040e-01  (68s)
+  [B0p] epoch  31  train 7.7988e-01  val 7.8021e-01  (100s)
+  [B0p] done: 40 epochs, best val 7.8007e-01, 128s
+  -> B0p                    bbh   TNR@TPR=0.9 te 0.1187  AUC te 0.5499
+  -> B0p                    sglf  TNR@TPR=0.9 te 0.1151  AUC te 0.5775
+
+=== C0 H1-L1 correlation (no training) ===
+  -> C0                     bbh   TNR@TPR=0.9 te 0.6153  AUC te 0.8965
+  -> C0                     sglf  TNR@TPR=0.9 te 0.7931  AUC te 0.9400
+
+=== A GWAK: one autoencoder per class ===
+  [A_AE_bg] epoch   1  train 7.8913e-01  val 7.8628e-01  (0s)
+  [A_AE_bg] epoch  11  train 7.8103e-01  val 7.8352e-01  (2s)
+  [A_AE_bg] epoch  21  train 7.7650e-01  val 7.8101e-01  (3s)
+  [A_AE_bg] epoch  31  train 7.7445e-01  val 7.8114e-01  (5s)
+  [A_AE_bg] done: 34 epochs, best val 7.8099e-01, 5s
+  [A_AE_bbh] epoch   1  train 7.3677e-01  val 7.3277e-01  (1s)
+  [A_AE_bbh] epoch  11  train 7.1900e-01  val 7.1919e-01  (11s)
+  [A_AE_bbh] epoch  21  train 7.1434e-01  val 7.1565e-01  (21s)
+  [A_AE_bbh] epoch  31  train 7.1288e-01  val 7.1476e-01  (31s)
+  [A_AE_bbh] epoch  41  train 7.1183e-01  val 7.1426e-01  (41s)
+  [A_AE_bbh] epoch  51  train 7.1100e-01  val 7.1399e-01  (51s)
+  [A_AE_bbh] epoch  61  train 7.1037e-01  val 7.1390e-01  (61s)
+  [A_AE_bbh] done: 65 epochs, best val 7.1373e-01, 65s
+  [A_AE_sglf] epoch   1  train 7.6697e-01  val 7.6088e-01  (1s)
+  [A_AE_sglf] epoch  11  train 7.2421e-01  val 7.2430e-01  (11s)
+  [A_AE_sglf] epoch  21  train 6.9894e-01  val 6.9967e-01  (21s)
+  [A_AE_sglf] epoch  31  train 6.9084e-01  val 6.9324e-01  (31s)
+  [A_AE_sglf] epoch  41  train 6.8653e-01  val 6.9005e-01  (41s)
+  [A_AE_sglf] epoch  51  train 6.8356e-01  val 6.8837e-01  (51s)
+  [A_AE_sglf] epoch  61  train 6.8133e-01  val 6.8779e-01  (61s)
+  [A_AE_sglf] epoch  71  train 6.7955e-01  val 6.8702e-01  (71s)
+  [A_AE_sglf] epoch  81  train 6.7813e-01  val 6.8732e-01  (81s)
+  [A_AE_sglf] done: 86 epochs, best val 6.8683e-01, 86s
+  -> A|known                bbh   TNR@TPR=0.9 te 0.9939  AUC te 0.9853
+  -> A|known                sglf  TNR@TPR=0.9 te 0.9390  AUC te 0.9684
+  -> A|unknown_bbh          bbh   TNR@TPR=0.9 te 0.4284  AUC te 0.8353
+  -> A|unknown_sglf         sglf  TNR@TPR=0.9 te 0.5853  AUC te 0.8527
+  -> A_nocorr|known         bbh   TNR@TPR=0.9 te 0.9905  AUC te 0.9818
+  -> A_nocorr|known         sglf  TNR@TPR=0.9 te 0.8879  AUC te 0.9574
+  -> A_nocorr|unknown_bbh   bbh   TNR@TPR=0.9 te 0.0945  AUC te 0.5349
+  -> A_nocorr|unknown_sglf  sglf  TNR@TPR=0.9 te 0.0251  AUC te 0.3773
+
+saved results_seed2.json
+seed=2 device=cuda NVIDIA GeForce GTX 1660
+
+=== B0-patch official Transformer AE, one token = one patch ===
+  [B0patch] epoch   1  train 5.7619e-01  val 1.3131e-01  (3s)
+  [B0patch] epoch  11  train 8.3555e-04  val 4.4082e-04  (28s)
+  [B0patch] epoch  21  train 4.0821e-04  val 3.8261e-04  (54s)
+  [B0patch] epoch  31  train 3.8706e-04  val 3.7953e-04  (79s)
+  [B0patch] epoch  41  train 3.8129e-04  val 3.7902e-04  (105s)
+  [B0patch] done: 50 epochs, best val 3.7853e-04, 127s
+  -> B0patch                bbh   TNR@TPR=0.9 te 0.0826  AUC te 0.4966
+  -> B0patch                sglf  TNR@TPR=0.9 te 0.0349  AUC te 0.4430
+
+saved results_seed2.json
+seed=2 device=cuda NVIDIA GeForce GTX 1660
+
+=== B0-patch official Transformer AE, one token = one patch ===
+  [B0patch] epoch   1  train 6.5334e-01  val 2.1595e-01  (4s)
+  [B0patch] epoch  11  train 1.8817e-03  val 1.7623e-03  (41s)
+  [B0patch] epoch  21  train 1.7427e-03  val 1.7421e-03  (79s)
+  [B0patch] epoch  31  train 1.7408e-03  val 1.7432e-03  (117s)
+  [B0patch] done: 36 epochs, best val 1.7412e-03, 135s
+  -> B0patch                bbh   TNR@TPR=0.9 te 0.1344  AUC te 0.5812
+  -> B0patch                sglf  TNR@TPR=0.9 te 0.0489  AUC te 0.4450
+
+saved results_seed2.json
