@@ -1,4 +1,4 @@
-# Exact versions used for all results in this folder (Python 3.13.9, Anaconda; see README §3).
+# Exact versions used for all results in this folder (Python 3.13.9, Anaconda).
 # Install PyTorch first for your CUDA version, e.g.:
 #   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
 torch==2.11.0
